@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "realismus:basalt"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "realismus:basalt_slab",
+    "count": 6
+  }
+}

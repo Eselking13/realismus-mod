@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "realismus:kalkstein"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "realismus:kalkstein_slab",
+    "count": 6
+  }
+}

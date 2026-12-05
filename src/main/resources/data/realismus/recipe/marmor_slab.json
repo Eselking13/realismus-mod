@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "realismus:marmor"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "realismus:marmor_slab",
+    "count": 6
+  }
+}

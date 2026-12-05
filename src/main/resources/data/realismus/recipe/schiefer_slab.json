@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "realismus:schiefer"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "id": "realismus:schiefer_slab",
+    "count": 6
+  }
+}

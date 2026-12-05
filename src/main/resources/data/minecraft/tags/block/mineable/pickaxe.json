@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "realismus:granit",
+    "realismus:granit_stairs",
+    "realismus:granit_slab",
+    "realismus:granit_vertical_slab",
+    "realismus:basalt",
+    "realismus:basalt_stairs",
+    "realismus:basalt_slab",
+    "realismus:basalt_vertical_slab",
+    "realismus:kalkstein",
+    "realismus:kalkstein_stairs",
+    "realismus:kalkstein_slab",
+    "realismus:kalkstein_vertical_slab",
+    "realismus:schiefer",
+    "realismus:schiefer_stairs",
+    "realismus:schiefer_slab",
+    "realismus:schiefer_vertical_slab",
+    "realismus:marmor",
+    "realismus:marmor_stairs",
+    "realismus:marmor_slab",
+    "realismus:marmor_vertical_slab"
+  ]
+}
