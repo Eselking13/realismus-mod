@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realismus:block/kalkstein_slab"
+    },
+    "type=double": {
+      "model": "realismus:block/kalkstein"
+    },
+    "type=top": {
+      "model": "realismus:block/kalkstein_slab_top"
+    }
+  }
+}

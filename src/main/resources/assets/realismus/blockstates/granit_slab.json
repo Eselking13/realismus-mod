@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realismus:block/granit_slab"
+    },
+    "type=double": {
+      "model": "realismus:block/granit"
+    },
+    "type=top": {
+      "model": "realismus:block/granit_slab_top"
+    }
+  }
+}

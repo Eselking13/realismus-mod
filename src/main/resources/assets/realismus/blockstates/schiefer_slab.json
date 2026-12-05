@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realismus:block/schiefer_slab"
+    },
+    "type=double": {
+      "model": "realismus:block/schiefer"
+    },
+    "type=top": {
+      "model": "realismus:block/schiefer_slab_top"
+    }
+  }
+}

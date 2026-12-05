@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "realismus:block/busch"
+      },
+      {
+        "model": "realismus:block/busch",
+        "y": 90
+      },
+      {
+        "model": "realismus:block/busch",
+        "y": 180
+      },
+      {
+        "model": "realismus:block/busch",
+        "y": 270
+      }
+    ]
+  }
+}

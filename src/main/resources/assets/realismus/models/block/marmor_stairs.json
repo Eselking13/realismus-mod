@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "realismus:block/marmor",
+    "top": "realismus:block/marmor",
+    "side": "realismus:block/marmor"
+  }
+}

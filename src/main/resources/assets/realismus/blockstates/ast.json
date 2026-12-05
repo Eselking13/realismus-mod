@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "realismus:block/ast"
+      },
+      {
+        "model": "realismus:block/ast",
+        "y": 90
+      },
+      {
+        "model": "realismus:block/ast",
+        "y": 180
+      },
+      {
+        "model": "realismus:block/ast",
+        "y": 270
+      }
+    ]
+  }
+}

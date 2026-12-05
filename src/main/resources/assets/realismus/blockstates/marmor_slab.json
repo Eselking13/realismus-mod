@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "realismus:block/marmor_slab"
+    },
+    "type=double": {
+      "model": "realismus:block/marmor"
+    },
+    "type=top": {
+      "model": "realismus:block/marmor_slab_top"
+    }
+  }
+}
